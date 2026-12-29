@@ -1,4 +1,4 @@
-import { HERO_IMAGE, STUDIO_CONTACT } from '../data/seedData';
+import { ABOUT_IMAGE, STUDIO_CONTACT } from '../data/seedData';
 import { UI_COPY } from '../data/translations';
 import { ClientBrand, Language } from '../types';
 import { ArtPlate } from './ArtPlate';
@@ -31,8 +31,8 @@ export function AboutView({ lang, clients }: AboutViewProps) {
         <div className="mt-14 md:mt-20">
           <ParallaxFrame speed={24} className="aspect-[16/9] md:aspect-[21/10] w-full bg-[#E8E4DC]">
             <ArtPlate
-              imageUrl={HERO_IMAGE}
-              alt="DOCMAC Design Studio"
+              imageUrl={ABOUT_IMAGE}
+              alt="DOCMAC Design Studio Manifesto"
               title="DOCMAC"
               priority
               zoomOnHover={false}

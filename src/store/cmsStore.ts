@@ -1,7 +1,7 @@
 import { SEED_DATA } from '../data/seedData';
 import { Language, StudioData } from '../types';
 
-const DATA_KEY = 'docmac_studio_data_v1';
+const DATA_KEY = 'docmac_studio_data_v2';
 const LANG_KEY = 'docmac_lang_pref_v1';
 
 /**
